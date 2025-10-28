@@ -1,0 +1,191 @@
+.bgc{
+    background-color: #34495e;
+  
+}
+.title{
+    text-shadow: 2px 2px 2px #CE5937;
+}
+
+.p_ple{
+  color: red;
+  background-color: green;
+  text-align: center;
+  margin-top: -1px;
+  padding: 8px;
+  font-weight: 700;
+}
+i.bi-facebook{
+    color: red;
+}
+i.bi-youtube{
+    color: green;
+}
+
+.position{
+    position: relative;
+
+}
+.site_logo{
+    position:absolute;
+    z-index: 10;
+     color: red;
+    left: 100px;
+    top: 60px;
+    display: flex;
+
+}
+.site_logo h3{
+    margin-top: 25px;
+  margin-left: 11px;
+  font-weight: 700;
+}
+.logo_banner{
+    position: relative;
+    z-index: 1;
+}
+ .admin_notice{
+
+  background-color: azure;
+  border: 1px solid #adb1b5;
+  padding-left: 60px;
+  padding-top: 10px;
+}
+.p_ple_msg{
+    margin-top: 10px;
+}
+.p_ple_msg p{
+    margin: 5px;
+}
+.p_ple_msg h3{
+    background-color: #adb1b5;
+    padding: 10px;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg, #0d25fdb2, #1e3853);
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+}
+
+.header img {
+  border: 3px solid #fff;
+}
+
+/* Navbar */
+.navbar-nav .nav-link {
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd !important;
+  background-color: #f1f1f1;
+  border-radius: 5px;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.sidebar h4 {
+  background: #a3be0cda;
+  color: white;
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+.sidebar a {
+  color: #0d7dfda2;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+ background: linear-gradient(90deg, #2f62afc2, #1523e7cc);
+  color: #ddd;
+  padding: 30px 0;
+}
+
+footer h4 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+footer a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #3114af;
+}
+
+footer i {
+  font-size: 1.5rem;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+footer i:hover {
+  color: #15fd0d;
+}
+
+/* Carousel */
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Site Logo */
+.site_logo h3 {
+  margin-top: 25px;
+  margin-left: 11px;
+  font-weight: 700;
+}
+
+/* Notice */
+.admin_notice {
+  background-color: rgb(187 199 175 / 85%);
+  border: 1px solid #adb1b5;
+  padding-left: 60px;
+  padding-top: 10px;
+}
+
+/* Principal Message */
+.p_ple_msg {
+  margin-top: 10px;
+}
+
+.p_ple_msg p {
+  margin: 5px;
+}
+
+.p_ple_msg h3 {
+  background-color: #91dd9dcc;
+  padding: 10px;
+}
+  .p_ple_msg {
+    margin-bottom: 30px; 
+    overflow: hidden; 
+  }
+
+ 
